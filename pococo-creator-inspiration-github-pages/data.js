@@ -4,7 +4,9 @@ window.POCOCO_LIBRARY = {
     { id: "neuro", label: "Neurodivergence & Sleep Education", short: "Neuro & Sleep" },
     { id: "wellness", label: "Evening Routines & Wellness", short: "Wellness" },
     { id: "spaces", label: "Room, Desk & Cozy Visuals", short: "Spaces" },
-    { id: "product", label: "Projection, Discs & Themed Visuals", short: "Product" }
+    { id: "product", label: "Projection, Discs & Themed Visuals", short: "Product" },
+    { id: "holiday", label: "Christmas & Seasonal Family Moments", short: "Christmas" },
+    { id: "education", label: "Early Learning, Speech & Classroom Ideas", short: "Education" }
   ],
   cases: [
     {

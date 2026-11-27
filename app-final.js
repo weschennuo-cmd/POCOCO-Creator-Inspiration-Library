@@ -19,6 +19,11 @@
     return `https://www.instagram.com/${type}/${item.shortcode}/embed/`;
   };
 
+  const exampleCount = document.querySelector("#example-count");
+  const directionCount = document.querySelector("#direction-count");
+  if (exampleCount) exampleCount.textContent = String(library.cases.length);
+  if (directionCount) directionCount.textContent = String(library.categories.length);
+
   library.categories.forEach((category, categoryIndex) => {
     const navLink = document.createElement("a");
     navLink.href = `#${category.id}`;
@@ -26,7 +31,11 @@
     navLink.dataset.section = category.id;
     nav.append(navLink);
 
-    const categoryCases = library.cases.filter((item) => item.category === category.id);
+    const categoryCases = library.cases
+      .map((item, originalIndex) => ({ item, originalIndex }))
+      .filter(({ item }) => item.category === category.id)
+      .sort((a, b) => (b.item.priority || 0) - (a.item.priority || 0) || a.originalIndex - b.originalIndex)
+      .map(({ item }) => item);
     const section = categoryTemplate.content.firstElementChild.cloneNode(true);
     section.id = category.id;
     section.dataset.section = category.id;
