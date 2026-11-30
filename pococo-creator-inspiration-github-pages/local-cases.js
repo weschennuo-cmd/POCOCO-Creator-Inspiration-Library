@@ -627,6 +627,22 @@
       learn:
         "Match each projection change to the music beat, then hold on one quiet human action so the product feels like part of a lived-in ritual."
     },
+    {
+      category: "neuro",
+      priority: 5,
+      title: "Softer Sensory Environments Beyond Bedtime",
+      platform: "instagram",
+      shortcode: "Dfk-JTZzXSH",
+      url: "https://www.instagram.com/reel/Dfk-JTZzXSH/",
+      direction: "Sensory needs • Everyday soft environments",
+      overview:
+        "Sonny J challenges the idea that dim light, quiet spaces, comfortable temperatures, gentle sounds, and sensory-soothing surroundings are only for sleep, showing POCOCO as part of an everyday comfort setup.",
+      watch: "Full reel",
+      visual:
+        "The reel reframes the projector as an everyday environmental tool: a real room becomes softer and more comfortable without relying on a big light or a bedtime-only routine.",
+      learn:
+        "Position softer environments as everyday support rather than a luxury, then show one concrete room transformation without making treatment claims."
+    },
   ];
 
   const firstFamily = library.cases.findIndex((item) => item.category === "family");
