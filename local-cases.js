@@ -611,6 +611,22 @@
       "visual": "Santa, a vintage toy shop, the Christmas tree plaza, and decorations turn the room into a complete seasonal story world.",
       "learn": "Use several related holiday scenes as a narrative environment, then connect the visual to a simple shared family ritual."
     },
+    {
+      category: "spaces",
+      priority: 6,
+      title: "A Cosmic Reading Night",
+      platform: "local",
+      videoSrc: "./pococo-creator-inspiration-github-pages/assets/cozy-evening-galaxy.mp4",
+      poster: "./pococo-creator-inspiration-github-pages/assets/cozy-evening-galaxy-poster.jpg",
+      direction: "Cozy evening • Music-led room atmosphere",
+      overview:
+        "A cinematic evening routine pairs quiet reading with a galaxy projection, making a simple room feel like an immersive night-in.",
+      watch: "Full video • 00:13",
+      visual:
+        "Strong beat-synced cuts move from reading under a star field to a Saturn-like ring and nebula projection, while warm decor keeps the room personal.",
+      learn:
+        "Match each projection change to the music beat, then hold on one quiet human action so the product feels like part of a lived-in ritual."
+    },
   ];
 
   const firstFamily = library.cases.findIndex((item) => item.category === "family");

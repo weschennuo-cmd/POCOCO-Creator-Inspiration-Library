@@ -6,8 +6,8 @@
     category: "family",
     title: "A Calm Bedtime with an Active Toddler",
     platform: "local",
-    videoSrc: "./pococo-creator-inspiration-github-pages/assets/original-toddler-bedtime.mp4",
-    poster: "./pococo-creator-inspiration-github-pages/assets/original-toddler-bedtime-poster.jpg",
+    videoSrc: "./assets/original-toddler-bedtime.mp4",
+    poster: "./assets/original-toddler-bedtime-poster.jpg",
     direction: "Toddler bedtime • Immersive visual transition",
     overview:
       "Uses a simple promise—creating a calm, cozy bedtime with an active toddler—then lets the projection guide the child from excited exploration into a shared reading moment.",
@@ -22,8 +22,8 @@
     category: "spaces",
     title: "A Cozy Bedroom Galaxy Transformation",
     platform: "local",
-    videoSrc: "./pococo-creator-inspiration-github-pages/assets/original-projection-showcase.webm",
-    poster: "./pococo-creator-inspiration-github-pages/assets/original-projection-showcase-poster.jpg",
+    videoSrc: "./assets/original-projection-showcase.webm",
+    poster: "./assets/original-projection-showcase-poster.jpg",
     direction: "Cozy bedroom • Day-to-night transformation",
     overview:
       "Moves from a bright, personality-filled bedroom into an immersive galaxy escape, using the projector as part of a relaxed solo evening rather than presenting it as a standalone demonstration.",
@@ -610,6 +610,22 @@
       "watch": "Full reel",
       "visual": "Santa, a vintage toy shop, the Christmas tree plaza, and decorations turn the room into a complete seasonal story world.",
       "learn": "Use several related holiday scenes as a narrative environment, then connect the visual to a simple shared family ritual."
+    },
+    {
+      category: "spaces",
+      priority: 6,
+      title: "A Cosmic Reading Night",
+      platform: "local",
+      videoSrc: "./assets/cozy-evening-galaxy.mp4",
+      poster: "./assets/cozy-evening-galaxy-poster.jpg",
+      direction: "Cozy evening • Music-led room atmosphere",
+      overview:
+        "A cinematic evening routine pairs quiet reading with a galaxy projection, making a simple room feel like an immersive night-in.",
+      watch: "Full video • 00:13",
+      visual:
+        "Strong beat-synced cuts move from reading under a star field to a Saturn-like ring and nebula projection, while warm decor keeps the room personal.",
+      learn:
+        "Match each projection change to the music beat, then hold on one quiet human action so the product feels like part of a lived-in ritual."
     },
   ];
 
