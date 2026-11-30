@@ -1,12 +1,12 @@
 window.POCOCO_LIBRARY = {
   categories: [
+    { id: "holiday", label: "Christmas & Seasonal Family Moments", short: "Christmas" },
     { id: "family", label: "Parenting & Kids’ Sleep", short: "Family" },
+    { id: "education", label: "Early Learning, Speech & Classroom Ideas", short: "Education" },
     { id: "neuro", label: "Neurodivergence & Sleep Education", short: "Neuro & Sleep" },
     { id: "wellness", label: "Evening Routines & Wellness", short: "Wellness" },
     { id: "spaces", label: "Room, Desk & Cozy Visuals", short: "Spaces" },
-    { id: "product", label: "Projection, Discs & Themed Visuals", short: "Product" },
-    { id: "holiday", label: "Christmas & Seasonal Family Moments", short: "Christmas" },
-    { id: "education", label: "Early Learning, Speech & Classroom Ideas", short: "Education" }
+    { id: "product", label: "Projection, Discs & Themed Visuals", short: "Product" }
   ],
   cases: [
     {
