@@ -323,6 +323,19 @@
       "learn": "Name the specific bedtime struggle, then show one repeatable element that makes the routine easier to return to."
     },
     {
+      "category": "education",
+      "priority": 5,
+      "title": "Projector-Powered Sensory Stories",
+      "platform": "instagram",
+      "shortcode": "DeUu5Hckhuc",
+      "url": "https://www.instagram.com/reel/DeUu5Hckhuc/",
+      "direction": "Sensory classroom • SEND learning",
+      "overview": "A sensory-classroom creator pairs projector tiles with sensory stories to give learners visual stimulation and a calmer way into the session.",
+      "watch": "Full reel",
+      "visual": "The projection is positioned as an adaptable classroom layer that can be stored, moved, and reused across topics.",
+      "learn": "Explain the learning context and the sensory benefit together; that makes the visual idea useful to educators rather than merely pretty."
+    },
+    {
       "category": "holiday",
       "priority": 5,
       "title": "Christmas Magic in a Toddler Bedroom",
