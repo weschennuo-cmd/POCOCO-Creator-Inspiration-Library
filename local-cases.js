@@ -336,6 +336,19 @@
       "learn": "Explain the learning context and the sensory benefit together; that makes the visual idea useful to educators rather than merely pretty."
     },
     {
+      "category": "wellness",
+      "priority": 4,
+      "title": "A Moon-Phase Yoga Practice",
+      "platform": "instagram",
+      "shortcode": "Deg8ZX0TsMr",
+      "url": "https://www.instagram.com/reel/Deg8ZX0TsMr/",
+      "direction": "Evening wellness • Yoga • Moon-phase reflection",
+      "overview": "A yoga creator pairs a galaxy projection with a moon-phase reflection, framing movement and rest as a practice that can meet changing energy.",
+      "watch": "Full reel",
+      "visual": "The creator’s yoga practice sits inside a quiet projected universe, so the atmosphere supports the message without overpowering the body-led movement.",
+      "learn": "Let the visual environment reinforce the emotional idea of the routine, then show both movement and rest so the wellness story feels human rather than over-promised."
+    },
+    {
       "category": "holiday",
       "priority": 5,
       "title": "Christmas Magic in a Toddler Bedroom",
