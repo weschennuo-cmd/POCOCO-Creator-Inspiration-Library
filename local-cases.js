@@ -127,21 +127,6 @@
         "Educational sleep content should connect the projector to environment cues and routine design, while avoiding promises that it treats anxiety or sleep problems."
     },
     {
-      category: "spaces",
-      title: "Tiny Universe Bedroom Ritual",
-      platform: "instagram",
-      shortcode: "Db--7OYtOn8",
-      url: "https://www.instagram.com/reel/Db--7OYtOn8/",
-      direction: "Bedroom transformation • Peaceful nighttime ritual",
-      overview:
-        "The creator’s hook is bringing the universe into the bedroom, turning an ordinary room into a peaceful little nighttime ritual.",
-      watch: "Full reel",
-      visual:
-        "This belongs with room inspiration because the central proof is spatial: the ceiling and bedroom become the story.",
-      learn:
-        "Use a simple transformation line, then hold on the room-wide projection long enough for viewers to feel the before-and-after."
-    },
-    {
       category: "wellness",
       title: "IVF Stress-Relief Room Idea",
       platform: "instagram",
@@ -247,7 +232,7 @@
         "Use a direct 'wind down with me' structure: start with the evening mood, reveal the galaxy ceiling, and end with a simple link or code CTA."
     },
     {
-      "category": "product",
+      "category": "spaces",
       "priority": 2,
       "title": "Witchy Childhood Memory Under the Stars",
       "platform": "instagram",
@@ -349,19 +334,6 @@
       "watch": "Full reel",
       "visual": "The holiday scene fills the room and the child’s reaction carries the emotional payoff.",
       "learn": "For seasonal content, show the repeated family ritual—not only the holiday disc—so the gift has a reason to matter every night."
-    },
-    {
-      "category": "education",
-      "priority": 5,
-      "title": "Projector-Powered Sensory Stories",
-      "platform": "instagram",
-      "shortcode": "DeUu5Hckhuc",
-      "url": "https://www.instagram.com/reel/DeUu5Hckhuc/",
-      "direction": "Sensory classroom • SEND learning",
-      "overview": "A sensory-classroom creator pairs projector tiles with sensory stories to give learners visual stimulation and a calmer way into the session.",
-      "watch": "Full reel",
-      "visual": "The projection is positioned as an adaptable classroom layer that can be stored, moved, and reused across topics.",
-      "learn": "Explain the learning context and the sensory benefit together; that makes the visual idea useful to educators rather than merely pretty."
     },
     {
       "category": "holiday",
@@ -585,7 +557,7 @@
       "learn": "Use a simple bedtime checklist and let the projection mark the transition into the quiet final minutes."
     },
     {
-      "category": "neuro",
+      "category": "education",
       "priority": 4,
       "title": "A Therapy-Informed Sensory Pause",
       "platform": "instagram",
